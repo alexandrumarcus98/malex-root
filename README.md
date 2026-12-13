@@ -1,5 +1,4 @@
-# malex-root
-# workspace-root
+# root
 
 [![CI](https://github.com/alexandrumarcus98/malex-root/actions/workflows/ci.yml/badge.svg)](https://github.com/alexandrumarcus98/malex-root/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -8,9 +7,9 @@ Multi-repository workspace template holding independent sibling projects side by
 
 | Project | Role |
 |---|---|
-| `malex-tech` | Developer site (Astro 6, Tailwind v4, Cloudflare Workers Static Assets) |
-| `malex-dashboard` | Edge ops dashboard (Cloudflare Worker + D1 + Cron + optional Azure probe) |
-| `muuvies` | Self-hosted media search, AI curator & seedbox control plane (FastAPI + React 19 + Docker Compose) |
+| `malex-tech` | Developer site (Astro 7, Tailwind v4, Cloudflare Workers Static Assets) |
+| `homelab` | Edge ops dashboard (Cloudflare Worker + D1 + Cron + optional Azure probe) |
+| `booth` | Self-hosted media search, AI curator & seedbox control plane (FastAPI + React 19 + Docker Compose) |
 
 See [CLAUDE.md](CLAUDE.md) for cross-project conventions, skill paths, and guardrails. Host-specific details belong in gitignored `CLAUDE.local.md` and `Makefile.local`.
 
@@ -29,11 +28,10 @@ On a fresh machine, configure `GITHUB_USER` (e.g. in `Makefile.local`) and run `
 ## Layout
 
 ```text
-malex-root/          ← workspace glue (CLAUDE.md, README.md, Makefile, .gitignore, LICENSE)
-workspace-root/      ← workspace glue (CLAUDE.md, README.md, Makefile, .gitignore, LICENSE)
-├── malex-dashboard/ ← own repo, gitignored here
+root/                ← workspace glue (CLAUDE.md, README.md, Makefile, .gitignore, LICENSE)
+├── homelab/         ← own repo, gitignored here
 ├── malex-tech/      ← own repo, gitignored here
-├── muuvies/         ← own repo, gitignored here
+├── booth/           ← own repo, gitignored here
 ├── CLAUDE.local.md  ← optional host overrides, gitignored
 ├── Makefile.local   ← optional Make variable overrides, gitignored
 └── notes/           ← scratch notes, gitignored

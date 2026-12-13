@@ -1,7 +1,7 @@
 # sibling projects (each is its own git repository)
-/malex-dashboard/
+/homelab/
 /malex-tech/
-/muuvies/
+/booth/
 
 # scratch, local overrides, and tool state
 /notes/
